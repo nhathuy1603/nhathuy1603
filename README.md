@@ -7,7 +7,7 @@ I combine technology, creativity, and business thinking to build practical digit
 - 🔭 **Currently focusing on:** Web & mobile application development, digital products, and AI-powered solutions.
 - 💼 **What I do:** Build websites and applications, develop digital marketing strategies, and create video/photo content for brands and businesses.
 - 🤝 **Collaboration:** Open to working with startups, businesses, and creative teams on technology and digital growth projects.
-- 📍 **Based in:** Da Nang, Viet Nam.
+- 📍 **Based in:** Ho Chi Minh - Da Nang, Viet Nam.
 
 ---
 
